@@ -20,11 +20,3 @@ th, td {
 th {
   background-color: lightgray;
 }
-
-input, select {
-  padding: 5px;
-}
-
-button {
-  padding: 6px 12px;
-}
